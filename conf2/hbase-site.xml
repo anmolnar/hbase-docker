@@ -18,10 +18,6 @@
     <value>file:///data-store/wal</value>
   </property>
   <property>
-    <name>hbase.master.store.dir</name>
-    <value>MasterData2</value>
-  </property>
-  <property>
     <name>hbase.store.file-tracker.impl</name>
     <value>FILE</value>
   </property>
@@ -48,23 +44,6 @@
   </property>
 
   <property>
-    <name>hbase.global.readonly.enabled</name>
-    <value>true</value>
-  </property>
-  <property>
-    <name>hbase.coprocessor.master.classes</name>
-    <value>org.apache.hadoop.hbase.security.access.ReadOnlyController</value>
-  </property>
-  <property>
-    <name>hbase.coprocessor.regionserver.classes</name>
-    <value>org.apache.hadoop.hbase.security.access.ReadOnlyController</value>
-  </property>
-  <property>
-    <name>hbase.coprocessor.region.classes</name>
-    <value>org.apache.hadoop.hbase.security.access.ReadOnlyController</value>
-  </property>
-
-  <property>
     <name>hbase.meta.table.suffix</name>
     <value>replica1</value>
   </property>
@@ -76,17 +55,4 @@
     <name>hbase.master.hbck.chore.interval</name>
     <value>0</value>
   </property>
-  <property>
-    <name>hbase.coprocessor.master.classes</name>
-    <value>org.apache.hadoop.hbase.security.access.ReadOnlyController</value>
-  </property>
-  <property>
-    <name>hbase.coprocessor.regionserver.classes</name>
-    <value>org.apache.hadoop.hbase.security.access.ReadOnlyController</value>
-  </property>
-  <property>
-    <name>hbase.coprocessor.region.classes</name>
-    <value>org.apache.hadoop.hbase.security.access.ReadOnlyController</value>
-  </property>
-
 </configuration>
